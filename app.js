@@ -131,8 +131,10 @@ const { error } = await query;
       return;
     }
 
-    $("transactionMessage").textContent =
-      "已儲存";
+    $("monthFilter").value = transaction.transaction_date.slice(0, 7);
+
+$("transactionMessage").textContent =
+  "已儲存";
 
     $("amount").value = "";
     $("note").value = "";
